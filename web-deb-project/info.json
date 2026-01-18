@@ -1,0 +1,6 @@
+{
+  "e": {"name": "Engineering Faculty","departments": ["CSE","ICT", "EEE", "ME", "Civil Engineering", "Chemical", "Aerospace", "IPE"]},
+  "l": {"name": "Life Science Faculty","departments": ["BGE", "Biotechnology", "Pharmacy", "Microbiology", "Zoology", "Botany"]},
+  "s": {"name": "Science Faculty","departments": ["Physics", "Chemistry", "Mathematics", "Statistics", "Geology",   "Astronomy"]},
+  "a": {"name": "Arts Faculty","departments": ["English", "History", "Economics", "Political Science", "Sociology", "Psychology"]}
+}
